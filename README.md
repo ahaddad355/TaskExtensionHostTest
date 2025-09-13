@@ -1,0 +1,1 @@
+Test for hanging tasks on extension host reload.
